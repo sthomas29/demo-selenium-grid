@@ -36,7 +36,7 @@ python -m pytest test_local.py
 
 ## 4) Démarrage Standalone
 L'infrastructure grid peut être lancée en Standalone sur votre poste :
-> Attention, chaque élément de l'infrastructure grid (hub & nodes) doivent être lancé dans son terminal respectif)
+> Attention, chaque élément de l'infrastructure grid (hub & nodes) doit être lancé dans son terminal respectif.
 
 ### 4.1) Lancement du hub
 ```
