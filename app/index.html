@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Application de démonstration QA</title></head>
+<body><h1>Formulaire d'inscription</h1>
+<form id="inscription"><label>Nom <input id="nom" required></label><label>Email <input id="email" type="email" required></label><button id="envoyer" type="submit">Envoyer</button></form>
+<p id="confirmation" role="status"></p>
+<script>document.getElementById('inscription').addEventListener('submit', e => {e.preventDefault(); document.getElementById('confirmation').textContent='Inscription confirmée pour '+document.getElementById('nom').value;});</script>
+</body></html>
